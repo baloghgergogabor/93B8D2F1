@@ -1,0 +1,22 @@
+[
+    {
+        "id":1,
+        "nev" : "Ady Endre",
+        "osztaly" : "11/A"
+    },
+    {
+        "id":2,
+        "nev" : "Petőfi Sándor",
+        "osztaly" : "12/B"
+    },
+    {
+        "id":3,
+        "nev" : "Babits Mihály",
+        "osztaly" : "10/C"
+    },
+    {
+        "id":4,
+        "nev" : "Madách Imre",
+        "osztaly" : "9/A"
+    }
+]
